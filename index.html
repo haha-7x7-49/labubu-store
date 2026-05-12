@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> HANUMU STORE 🎀</title>
+<link rel="stylesheet" href="stylehanum.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins&family=Fredoka&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- LOADING SCREEN -->
+<div id="loader">
+  <img src="logowebhanum.png" alt="Hanumu Store Logo">
+</div>
+
+<header>
+  <div class="logo-area">
+    <img src="logowebhanum.png" alt="Logo">
+    <h1>🎀 Labubu Store 🎀</h1>
+  </div>
+  <nav>
+   <nav>
+  <button onclick="showPage('dashboard')">Home</button>
+  <button onclick="showPage('labubu')">Labubu</button>
+  <button onclick="showPage('keychain')">Keychain</button>
+  <button onclick="showPage('bag'); scrollToBag()">Bag</button>
+
+  <button onclick="scrollToReviews()">Reviews</button>
+
+  <button onclick="showPage('cart')">🛒 (<span id="cart-count">0</span>)</button>
+</nav>
+</header>
+
+<!-- DASHBOARD -->
+<section id="dashboard" class="page">
+
+  <div class="hero">
+    <video autoplay muted loop onerror="hideBrokenMedia(this)">
+      <source src="./video%20labubu%20uprak%20tik.mp4" type="video/mp4">
+      Browser Anda tidak mendukung video atau file video tidak ditemukan.
+    </video>
+    <div class="hero-text">
+      <h1>Welcome to Labubu World 🎀</h1>
+      <button onclick="showPage('labubu')">Shop Now</button>
+    </div>
+  </div>
+
+  <h2>🌸 Our Story 🌸</h2>
+  <p>Labubu is a viral monster doll character and one of the most popular designer toy collections today. Behind its cute yet creepy appearance, Labubu has a unique history and is often regarded by its fans as a “cute little devil” doll.</p>
+
+
+  <div class="founder">
+
+  <div class="founder-img">
+    <img src="./hanumuu.png" width= "300" ="Founder photo" title="Founder photo" onerror="fallbackImage(this)">
+  </div>
+
+  <div class="founder-text">
+    <p>
+      “I want every Labubu to bring a little joy to whoever owns it 💖”
+    </p>
+    <h4>— Hanum, Founder of Labubu Store</h4>
+  </div>
+
+</div>
+</section>
+
+<!-- LABUBU -->
+<section id="labubu" class="page">
+  <h2>Labubu</h2>
+  <div class="products">
+
+    <div class="product">
+      <img src="./labubu1.png">
+      <h3>Spooky Boo</h3>
+      <p class="price">Rp 50.000</p>
+      <button onclick="addToCart('Spooky Boo')">Add</button>
+    </div>
+
+    <div class="product">
+      <img src="./labubu2.png">
+      <h3>Forest Buddy</h3>
+      <p class="price">Rp 55.000</p>
+      <button onclick="addToCart('Forest Buddy')">Add</button>
+    </div>
+
+    <div class="product">
+      <img src="./labubu3.png">
+      <h3>Cotton Candy</h3>
+      <p class="price">Rp 60.000</p>
+      <button onclick="addToCart('Cotton Candy')">Add</button>
+    </div>
+
+    <div class="product">
+      <img src="./labubu4.png">
+      <h3>Baby Blue</h3>
+      <p class="price">Rp 52.000</p>
+      <button onclick="addToCart('Baby Blue')">Add</button>
+    </div>
+
+    <div class="product">
+      <img src="./labubu5.png">
+      <h3>Snowy Hug</h3>
+      <p class="price">Rp 58.000</p>
+      <button onclick="addToCart('Snowy Hug')">Add</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- KEYCHAIN -->
+<section id="keychain" class="page">
+  <h2>Keychain</h2>
+  <div class="products">
+
+    <div class="product">
+      <img src="./kc1.png">
+      <h3>Bubble Boo</h3>
+      <p class="price">Rp 20.000</p>
+      <button onclick="addToCart('Bubble Boo')">Add</button>
+    </div>
+
+    <div class="product">
+      <img src="./kc2.png">
+      <h3>Sunny Pop</h3>
+      <p class="price">Rp 22.000</p>
+      <button onclick="addToCart('Sunny Pop')">Add</button>
+    </div>
+
+    <div class="product">
+      <img src="./kc3.png">
+      <h3>Jelly Wink</h3>
+      <p class="price">Rp 25.000</p>
+      <button onclick="addToCart('Jelly Wink')">Add</button>
+    </div>
+
+    <div class="product">
+      <img src="./kc4.png">
+      <h3>Peachy Giggle</h3>
+      <p class="price">Rp 23.000</p>
+      <button onclick="addToCart('Peachy Giggle')">Add</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- BAG -->
+<section id="bag" class="page">
+  <h2>Bag</h2>
+  <div class="products">
+
+    <div class="product">
+      <img src="./bag1.png">
+      <h3>Flutter Shy</h3>
+      <p class="price">Rp 80.000</p>
+      <button onclick="addToCart('Flutter Shy')">Add</button>
+    </div>
+
+    <div class="product">
+      <img src="./bag2.png">
+      <h3>Pinky Pie</h3>
+      <p class="price">Rp 85.000</p>
+      <button onclick="addToCart('Pinky Pie')">Add</button>
+    </div>
+
+    <div class="product">
+      <img src="./bag3.png">
+      <h3>Cutie Heart</h3>
+      <p class="price">Rp 90.000</p>
+      <button onclick="addToCart('Cutie Heart')">Add</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- CART -->
+<section id="cart" class="page">
+  <h2>Cart</h2>
+  <div id="cart-items"></div>
+  <h3>Total Item: <span id="total-items">0</span></h3>
+  <h3>Total Harga: Rp <span id="total-price">0</span></h3>
+  <button onclick="showPage('checkout')">Checkout</button>
+</section>
+
+<!-- CHECKOUT -->
+<section id="checkout" class="page">
+  <h2>Checkout</h2>
+
+  <label>Pilih Bank:</label><br>
+  <select id="bank">
+    <option value="">-- Pilih Bank --</option>
+    <option>BCA</option>
+    <option>BRI</option>
+    <option>Mandiri</option>
+    <option>BNI</option>
+  </select>
+
+  <br><br>
+
+  <label>Masukkan PIN:</label><br>
+  <input type="password" id="pin" placeholder="••••••">
+
+  <br><br>
+
+  <button onclick="checkout()">Bayar</button>
+</section>
+
+<p id="notif"></p>
+<!-- THANK YOU SCREEN -->
+<div id="thanks-screen">
+
+  <div class="thanks-box">
+    <img src="logowebhanum.png" alt="Logo">
+
+    <h1>Thank You 💖</h1>
+
+    <p>
+      Your order has been successfully placed! <br>
+      Thank you for shopping at Hanumu Store 🎀
+    </p>
+
+    <button onclick="closeThanks()">
+      Back to Home
+    </button>
+  </div>
+
+</div>
+
+<!-- CUSTOMER REVIEW -->
+<section id="review-section" class="page-review">
+
+  <h2>Customer Reviews 💖</h2>
+
+  <div class="review-container">
+
+    <div class="review-card">
+      <h3>🌸 Arinkiyowo</h3>
+      <p>
+        “OMG packagingnya lucu banget 😭💖 
+        Labubunya juga super fluffy!”
+      </p>
+      <span>★★★★★</span>
+    </div>
+
+    <div class="review-card">
+      <h3>🎀 Dayyanagemesh</h3>
+      <p>
+        “Udah beli 3x di sini dan ga pernah kecewaaa ✨”
+      </p>
+      <span>★★★★★</span>
+    </div>
+
+    <div class="review-card">
+      <h3>🧸 Alfiaimut</h3>
+      <p>
+        “Asli ini toko paling aesthetic yang pernah aku lihat 😭”
+      </p>
+      <span>★★★★★</span>
+    </div>
+     <div class="review-card">
+      <h3>🧸 heinum</h3>
+      <p>
+        “gile cute banget labubunyaa, sukaa bgt! bintang 5🫶⭐”
+      </p>
+      <span>★★★★★</span>
+    </div>
+    <div class="review-card">
+      <h3>🧸 pakandretik</h3>
+      <p>
+        “berasa masuk di film" dongeng gitu, adorable bangett!🙌”
+      </p>
+      <span>★★★★★</span>
+    </div>
+    <div class="review-card">
+      <h3>🧸 Labewbew24kgold</h3>
+      <p>
+        “It Such a worth it shop! Like in the Heaven🤍”
+      </p>
+      <span>★★★★★</span>
+    </div>
+    <div class="review-card">
+      <h3>🧸 Almirapalingimup</h3>
+      <p>
+        “gile coy temen gue udah jadi CEO labubu, kerenn😭💙”
+      </p>
+      <span>★★★★★</span>
+    </div>
+    <div class="review-card">
+      <h3>🧸 Astutilembuthatinya</h3>
+      <p>
+        “gils, parah, gacor, labubunya gemesin terus, aku tidur bareng dia terus"
+      </p>
+      <span>★★★★★</span>
+    </div>
+
+  </div>
+
+</section>
+
+<script>
+let cart = {};
+let prices = {
+  "Spooky Boo": 50000,
+  "Forest Buddy": 55000,
+  "Cotton Candy": 60000,
+  "Baby Blue": 52000,
+  "Snowy Hug": 58000,
+
+  "Bubble Boo": 20000,
+  "Sunny Pop": 22000,
+   "Jelly Wink": 25000,
+  "Peachy Giggle": 23000,
+
+  "Flutter Shy": 80000,
+  "Pinky Pie": 85000,
+  "Cutie Heart": 90000
+}
+
+function fallbackImage(img){
+  img.onerror = null;
+  img.alt = "Image not found";
+  img.src = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='200'%3E%3Crect width='100%25' height='100%25' fill='%23ffe4ec'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%23ff69b4' font-family='Arial' font-size='16'%3EImage not found%3C/text%3E%3C/svg%3E";
+}
+
+function hideBrokenMedia(media){
+  media.style.display = "none";
+}
+
+function showPage(id){
+  document.querySelectorAll('.page').forEach(p => p.style.display='none');
+  document.getElementById(id).style.display='block';
+}
+
+function addToCart(item){
+  cart[item] = (cart[item] || 0) + 1;
+  showNotif(item + " ditambahkan 💖");
+  updateCart();
+}
+
+function updateCart(){
+  let container = document.getElementById("cart-items");
+  container.innerHTML = "";
+
+  let totalItem = 0;
+  let totalPrice = 0;
+
+  for(let item in cart){
+    let qty = cart[item];
+    let price = prices[item];
+    let subtotal = qty * price;
+
+    let div = document.createElement("div");
+    div.innerHTML = `
+      ${item} <br>
+      Rp ${price.toLocaleString()} x ${qty} = <b>Rp ${subtotal.toLocaleString()}</b> <br>
+      <button onclick="changeQty('${item}', -1)">-</button>
+      <button onclick="changeQty('${item}', 1)">+</button>
+      <button onclick="removeItem('${item}')">❌</button>
+    `;
+
+    container.appendChild(div);
+
+    totalItem += qty;
+    totalPrice += subtotal;
+  }
+
+  document.getElementById("cart-count").innerText = totalItem;
+  document.getElementById("total-items").innerText = totalItem;
+  document.getElementById("total-price").innerText = totalPrice.toLocaleString();
+}
+
+function changeQty(item, val){
+  cart[item] += val;
+  if(cart[item] <= 0) delete cart[item];
+  updateCart();
+}
+
+function removeItem(item){
+  delete cart[item];
+  updateCart();
+}
+
+function checkout(){
+  let bank = document.getElementById("bank").value;
+  let pin = document.getElementById("pin").value;
+
+  if(bank === ""){
+    alert("⚠️ Pilih bank dulu ya!");
+    return;
+  }
+
+  if(pin === ""){
+    alert("⚠️ Masukkan PIN dulu!");
+    return;
+  }
+
+  if(pin.length < 4){
+    alert("⚠️ PIN minimal 4 digit!");
+    return;
+  }
+
+  document.getElementById("thanks-screen").style.display = "flex";
+
+  cart = {};
+  updateCart();
+
+  document.getElementById("pin").value = "";
+  document.getElementById("bank").value = "";
+}
+
+function closeThanks(){
+  document.getElementById("thanks-screen").style.display = "none";
+  showPage('dashboard');
+}
+function showNotif(text){
+  let notif = document.getElementById("notif");
+  notif.innerText = text;
+  notif.style.display = "block";
+
+  setTimeout(() => {
+    notif.style.display = "none";
+  }, 2000);
+}
+window.addEventListener("load", function(){
+
+  setTimeout(() => {
+    document.getElementById("loader").style.display = "none";
+  }, 2500);
+});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/cursor-effects@latest/dist/browser.js"></script>
+
+<script>
+new cursoreffects.fairyDustCursor({
+  colors: ["#ff69b4", "#ffc0cb", "#ffd6eb"]
+});
+function scrollToReviews(){
+  document.getElementById("review-section")
+    .scrollIntoView({
+      behavior: "smooth"
+    });
+}
+
+// punya pak andre
+function scrollToBag(){
+  document.getElementById("review-section")
+    .scrollIntoView({
+      behavior: "smooth"
+    });
+}
+</script>
+
+</body>
+</html>
